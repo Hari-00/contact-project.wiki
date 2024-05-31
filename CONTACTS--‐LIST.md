@@ -17,6 +17,6 @@ Exiting the Program: The q option allows the user to exit the
 
 **Advantages**:-
              
-            *)Easy to use 
-            *)Every contact is store in the file
+            ***)Easy to use **
+            ***)Every contact is store in the file**
    
